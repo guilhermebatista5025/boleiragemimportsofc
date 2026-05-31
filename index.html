@@ -1,0 +1,895 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boleiragem Imports | Camisas de Time Personalizadas Premium</title>
+    <meta name="description" content="A melhor loja de camisas de time tailandesas 1:1 personalizadas. Crie sua armadura com nome e número e receba em casa com frete grátis!">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/loja.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Ambient Glow Background Elements -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo" id="nav-logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="url(#goldGradient)" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="20" stroke="url(#goldGradient)" stroke-width="0.5" stroke-dasharray="2 2"/>
+                    <!-- Cleat vector hanging -->
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="url(#goldGradient)" opacity="0.8"/>
+                    <path d="M18 13.5L20 12.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M22 18.5L24 17.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M25 23.5L27 22.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <!-- Cleat studs -->
+                    <path d="M15 31V32.5M19 31V32.5M23 31V32.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <!-- Hanger line -->
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="url(#goldGradient)" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0" y1="0" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ffe082" />
+                            <stop offset="50%" stop-color="#d4af37" />
+                            <stop offset="100%" stop-color="#8a6f27" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">BOLEIRAGEM</span>
+                    <span class="logo-subtitle">IMPORTS</span>
+                </div>
+            </a>
+
+            <!-- Search Bar (Glassmorphism) -->
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Buscar seu time de coração...">
+            </div>
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+                <a href="#customizer" class="nav-link customizer-shortcut"><i class="fa-solid fa-shirt"></i> Personalizar</a>
+                <a href="pages/loja.html" class="nav-link"><i class="fa-solid fa-store"></i> Catálogo</a>
+                <button class="cart-btn" id="cart-toggle">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section - Full Width Image Carousel -->
+    <section class="hero-section" id="hero-section">
+        <!-- Prev / Next arrows -->
+        <button class="hero-arrow hero-arrow-prev" id="hero-prev" aria-label="Slide anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="hero-arrow hero-arrow-next" id="hero-next" aria-label="Próximo slide">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Slides -->
+        <div class="hero-slides" id="hero-slides">
+
+            <!-- Slide 1: Boleiragem Black & Gold -->
+            <div class="hero-slide active" data-slide="0" style="background-image: url('assets/hero_slide_1.jpg');">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-slide-inner">
+                    <div class="hero-slide-content">
+                        <span class="badge-hero">⚡ EDIÇÃO EXCLUSIVA BOLEIRAGEM</span>
+                        <h1>VISTA A SUA<br><span class="text-gold">ARMADURA</span> ÚNICA</h1>
+                        <p>A camisa exclusiva Black &amp; Gold da Boleiragem — design premium com personalização inclusa. Qualidade Thai 1:1 imbatível.</p>
+                        <div class="hero-buttons">
+                            <a href="#customizer" class="btn btn-primary btn-glow"><i class="fa-solid fa-wand-magic-sparkles"></i> Personalizar Agora</a>
+                            <a href="pages/loja.html" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Ver Catálogo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Brasil Home -->
+            <div class="hero-slide" data-slide="1" style="background-image: url('assets/hero_slide_2.jpg');">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-slide-inner">
+                    <div class="hero-slide-content">
+                        <span class="badge-hero" style="color:#009c3b; border-color: rgba(0,156,59,0.5); background: rgba(0,156,59,0.1);">🇧🇷 SELEÇÃO BRASILEIRA</span>
+                        <h1>O MANTO DO<br><span style="color:#f2df3a;">BRASIL</span> 2026</h1>
+                        <p>A camisa mais amada do planeta em acabamento Thai 1:1 perfeito. Personalize com nome e número para entrar em campo com a seleção.</p>
+                        <div class="hero-buttons">
+                            <a href="#customizer" class="btn btn-primary btn-glow" style="background: linear-gradient(135deg,#009c3b,#006622);"><i class="fa-solid fa-wand-magic-sparkles"></i> Personalizar Agora</a>
+                            <a href="pages/loja.html" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Ver Catálogo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Real Madrid -->
+            <div class="hero-slide" data-slide="2" style="background-image: url('assets/hero_slide_3.jpg');">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-slide-inner">
+                    <div class="hero-slide-content">
+                        <span class="badge-hero" style="color:#c8a951; border-color: rgba(200,169,81,0.5); background: rgba(200,169,81,0.1);">🏆 CLUBES EUROPEUS</span>
+                        <h1>REAL MADRID<br><span class="text-gold">HOME 2026</span></h1>
+                        <p>O uniforme do clube mais vitorioso do mundo. Thai Premium 1:1 com bordado oficial e personalização em dourado reluzente.</p>
+                        <div class="hero-buttons">
+                            <a href="#customizer" class="btn btn-primary btn-glow"><i class="fa-solid fa-wand-magic-sparkles"></i> Personalizar Agora</a>
+                            <a href="pages/loja.html" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Ver Catálogo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Flamengo -->
+            <div class="hero-slide" data-slide="3" style="background-image: url('assets/hero_slide_4.jpg');">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-slide-inner">
+                    <div class="hero-slide-content">
+                        <span class="badge-hero" style="color:#e30613; border-color: rgba(227,6,19,0.5); background: rgba(227,6,19,0.1);">🔴⚫ MAIS QUERIDO DO BRASIL</span>
+                        <h1>FLAMENGO<br><span style="color:#e30613;">HOME 2026</span></h1>
+                        <p>O manto mais vendido do Brasil em acabamento Thai 1:1 com costura impecável. Personalize com seu nome e o número do seu ídolo.</p>
+                        <div class="hero-buttons">
+                            <a href="#customizer" class="btn btn-primary btn-glow" style="background: linear-gradient(135deg,#e30613,#7a0000);"><i class="fa-solid fa-wand-magic-sparkles"></i> Personalizar Agora</a>
+                            <a href="pages/loja.html" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Ver Catálogo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Dot indicators -->
+        <div class="hero-dots" id="hero-dots">
+            <button class="hero-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-index="3" aria-label="Slide 4"></button>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="hero-progress"><div class="hero-progress-bar" id="hero-progress-bar"></div></div>
+    </section>
+
+
+    <!-- Infinite Brands Marquee Banner -->
+    <div class="brands-marquee">
+        <div class="brands-marquee-track">
+            <span class="marquee-item">NIKE</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">ADIDAS</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">PUMA</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">UMBRO</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">NEW BALANCE</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">KAPPA</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">UNDER ARMOUR</span>
+            <span class="marquee-separator">⚽</span>
+            
+            <!-- Duplicated set for infinite loop seamless scroll -->
+            <span class="marquee-item">NIKE</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">ADIDAS</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">PUMA</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">UMBRO</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">NEW BALANCE</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">KAPPA</span>
+            <span class="marquee-separator">⚽</span>
+            <span class="marquee-item">UNDER ARMOUR</span>
+            <span class="marquee-separator">⚽</span>
+        </div>
+    </div>
+
+<!-- SECTION DOS CARDS QUE VAI FICAR EMBAIXO DO SLIDER -->
+
+<section class="promo-cards">
+
+    <a href="pages/loja.html" class="promo-card">
+        <img src="assets/cards/banner-da-copa.png" alt="Copa do Mundo">
+    </a>
+
+    <a href="pages/loja.html" class="promo-card">
+        <img src="assets/cards/banner-do-hexa.png" alt="Seleção Brasileira">
+    </a>
+
+</section>
+
+<!-- FIM DA SECTION DOS CARDS QUE VAI FICAR EMBAIXO DO SLIDER -->
+
+
+
+ <!-- Main Products Catalog Section -->
+    <section class="catalog-section" id="catalog">
+        <div class="section-header text-center">
+            <span class="section-tag">NOSSA LOJA</span>
+        </div>
+
+        <!-- Catalog Controls (Filters & Sorting) -->
+        <div class="catalog-controls">
+            <!-- Category Tabs (Glassmorphism Buttons) -->
+            <div class="category-tabs" id="category-filters">
+                <button class="tab-btn active" data-category="all">Todos os Mantos</button>
+                <button class="tab-btn" data-category="nacional">Nacionais</button>
+                <button class="tab-btn" data-category="europeu">Europeus</button>
+                <button class="tab-btn" data-category="retro">Retrô Históricos</button>
+                <button class="tab-btn" data-category="especial">Especiais Boleiragem</button>
+            </div>
+
+            <!-- Sorting dropdown -->
+            <div class="sort-wrapper">
+                <label for="sort-select"><i class="fa-solid fa-arrow-down-short-wide"></i> Ordenar por:</label>
+                <select id="sort-select" class="form-control-sm">
+                    <option value="relevance">Mais Relevantes</option>
+                    <option value="price-asc">Menor Preço</option>
+                    <option value="price-desc">Maior Preço</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-container">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+
+<section class="categories">
+    <div class="section-header">
+        <h2>Categorias</h2>
+    </div>
+
+    <div class="categories-grid">
+
+        <a href="pages/loja.html?cat=retro" class="category-item">
+            <img src="assets/categorias/item_1.png" alt="Retrô">
+            <span>Retrô</span>
+        </a>
+
+        <a href="pages/loja.html?cat=lancamentos" class="category-item">
+            <img src="assets/categorias/item_4.png" alt="Novidades">
+            <span>Novidades</span>
+        </a>
+
+        <a href="pages/loja.html?cat=brasileirao" class="category-item">
+            <img src="assets/categorias/item_2.png" alt="Brasileirão">
+            <span>Brasileirão</span>
+        </a>
+
+        <a href="pages/loja.html?cat=selecao" class="category-item">
+            <img src="assets/categorias/item_3.png" alt="Seleções">
+            <span>Seleções</span>
+        </a>
+
+        <a href="pages/loja.html?cat=europa" class="category-item">
+            <img src="assets/categorias/item_5.png" alt="Europa">
+            <span>Europa</span>
+        </a>
+
+        <a href="pages/loja.html?cat=misteriosa" class="category-item">
+            <img src="assets/categorias/item_8.png" alt="Box Misteriosa">
+            <span>Box Misteriosa</span>
+        </a>
+
+    </div>
+</section>
+
+    
+
+ <!-- Interactive Customizer Section — 3 Steps -->
+    <section class="customizer-section" id="customizer">
+        <div class="section-header text-center">
+            <span class="section-tag">SIMULADOR INTERATIVO</span>
+            <h2>Monte Sua Camisa em Tempo Real</h2>
+            <p class="section-desc">Escolha o modelo, personalize com nome e número e veja o resultado antes de comprar!</p>
+        </div>
+
+        <!-- Step Progress Indicator -->
+        <div class="cust-stepper" id="cust-stepper">
+            <div class="cust-step active" data-step="1">
+                <div class="cust-step-circle"><i class="fa-solid fa-shirt"></i></div>
+                <span class="cust-step-label">Modelo</span>
+            </div>
+            <div class="cust-step-line" id="cust-line-1"></div>
+            <div class="cust-step" data-step="2">
+                <div class="cust-step-circle"><i class="fa-solid fa-pen-nib"></i></div>
+                <span class="cust-step-label">Personalizar</span>
+            </div>
+            <div class="cust-step-line" id="cust-line-2"></div>
+            <div class="cust-step" data-step="3">
+                <div class="cust-step-circle"><i class="fa-solid fa-check"></i></div>
+                <span class="cust-step-label">Confirmar</span>
+            </div>
+        </div>
+
+        <div class="customizer-container">
+
+            <!-- Left: Live Dual Preview (sticky across all steps) -->
+            <div class="customizer-preview-new">
+                <div class="jersey-dual-preview">
+                    <!-- Front -->
+                    <div class="jersey-preview-card">
+                        <img id="preview-img-front" src="assets/jersey_black_gold.png" alt="Frente da Camisa" class="preview-jersey-img">
+                        <div class="preview-card-label"><i class="fa-solid fa-eye"></i> FRENTE</div>
+                    </div>
+                    <!-- Back with text overlay -->
+                    <div class="jersey-preview-card preview-back-card">
+                        <img id="preview-img-back" src="assets/jersey_black_gold_back.png" alt="Costas da Camisa" class="preview-jersey-img">
+                        <div class="preview-text-overlay" id="preview-text-overlay">
+                            <span class="preview-name-text" id="preview-name-text">SEU NOME</span>
+                            <span class="preview-number-text" id="preview-number-text">10</span>
+                        </div>
+                        <div class="preview-card-label"><i class="fa-solid fa-rotate-180"></i> COSTAS</div>
+                    </div>
+                </div>
+                <!-- Price display -->
+                <div class="preview-price-tag">
+                    <span class="preview-orig-price" id="preview-orig-price">R$ 199,90</span>
+                    <span class="preview-disc-price" id="preview-disc-price">R$ 159,90</span>
+                    <span class="badge-discount-tag" style="grid-column:auto; margin-left:auto;"><i class="fa-solid fa-fire"></i> 20% OFF</span>
+                </div>
+            </div>
+
+            <!-- Right: Step Panels -->
+            <div class="customizer-steps-container">
+
+                <!-- ── STEP 1: Choose Model ─────────────────────────── -->
+                <div class="cust-step-panel active" id="cust-panel-1">
+                    <h3 class="step-panel-title">
+                        <span class="step-num">01</span> Escolha o Modelo
+                    </h3>
+
+                    <!-- Model Grid (rendered by JS from PRODUCTS) -->
+                    <div class="model-select-grid" id="model-select-grid"></div>
+
+                    <div class="step1-bottom">
+                        <!-- Quantity -->
+                        <div class="input-group">
+                            <label>Quantidade:</label>
+                            <div class="qty-control-row">
+                                <button class="qty-btn-ctrl" id="cust-qty-minus"><i class="fa-solid fa-minus"></i></button>
+                                <span class="qty-value" id="cust-qty-display">1</span>
+                                <button class="qty-btn-ctrl" id="cust-qty-plus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <!-- Size -->
+                        <div class="input-group">
+                            <label>Tamanho:</label>
+                            <div class="size-selector" id="cust-size-selector">
+                                <button class="size-btn" data-size="P">P</button>
+                                <button class="size-btn active" data-size="M">M</button>
+                                <button class="size-btn" data-size="G">G</button>
+                                <button class="size-btn" data-size="GG">GG</button>
+                                <button class="size-btn" data-size="XG">XG</button>
+                            </div>
+                            <span class="size-helper"><i class="fa-solid fa-circle-info"></i> P (1,65–1,70m) | M (1,70–1,75m) | G (1,75–1,80m) | GG (1,80–1,85m)</span>
+                        </div>
+
+                        <button class="btn btn-primary btn-glow btn-block" id="btn-cust-step1-next">
+                            Continuar <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ── STEP 2: Personalize ──────────────────────────── -->
+                <div class="cust-step-panel" id="cust-panel-2">
+                    <h3 class="step-panel-title">
+                        <span class="step-num">02</span> Personalize sua Armadura
+                    </h3>
+
+                    <div class="input-group">
+                        <div class="input-label-row">
+                            <label for="cust-name-input">Nome nas Costas:</label>
+                            <span class="input-hint" id="cust-name-counter">0/12</span>
+                        </div>
+                        <input type="text" id="cust-name-input" class="form-control text-uppercase" placeholder="Ex: NEYMAR JR" maxlength="12">
+                    </div>
+
+                    <div class="input-group">
+                        <div class="input-label-row">
+                            <label for="cust-number-input">Número:</label>
+                            <span class="input-hint">1 – 99</span>
+                        </div>
+                        <input type="number" id="cust-number-input" class="form-control" placeholder="10" min="1" max="99">
+                    </div>
+
+                    <div class="options-row">
+                        <div class="option-col">
+                            <label>Cor da Fonte:</label>
+                            <div class="color-picker-group" id="cust-color-group">
+                                <button class="color-btn active" data-color="gold" style="background: linear-gradient(135deg,#ffe082,#d4af37); border-color:#fff;" title="Dourado"></button>
+                                <button class="color-btn" data-color="white" style="background:#ffffff;" title="Branco"></button>
+                                <button class="color-btn" data-color="black" style="background:#111111;" title="Preto"></button>
+                            </div>
+                        </div>
+                        <div class="option-col">
+                            <label>Estilo do Número:</label>
+                            <div class="font-picker-group" id="cust-font-group">
+                                <button class="font-btn active" data-font="modern">MODERNO</button>
+                                <button class="font-btn" data-font="classic">RETRÔ</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-nav-row">
+                        <button class="btn btn-secondary" id="btn-cust-step2-back">
+                            <i class="fa-solid fa-arrow-left"></i> Voltar
+                        </button>
+                        <button class="btn btn-primary btn-glow" id="btn-cust-step2-next">
+                            Confirmar <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ── STEP 3: Confirm & Cart ───────────────────────── -->
+                <div class="cust-step-panel" id="cust-panel-3">
+                    <h3 class="step-panel-title">
+                        <span class="step-num">03</span> Confirme seu Pedido
+                    </h3>
+
+                    <div class="order-summary-card" id="cust-order-summary">
+                        <!-- Rendered by JS -->
+                    </div>
+
+                    <div class="panel-price-box">
+                        <span class="price-label">Total do Pedido:</span>
+                        <div class="price-container">
+                            <span class="original-price" id="cust-total-orig">R$ 199,90</span>
+                            <span class="discounted-price" id="cust-total-disc">R$ 159,90</span>
+                        </div>
+                        <span class="badge-discount-tag"><i class="fa-solid fa-fire"></i> 20% OFF DE LANÇAMENTO</span>
+                    </div>
+
+                    <div class="step-nav-row">
+                        <button class="btn btn-secondary" id="btn-cust-step3-back">
+                            <i class="fa-solid fa-arrow-left"></i> Voltar
+                        </button>
+                        <button class="btn btn-primary btn-glow" id="btn-add-custom" style="flex:1;">
+                            <i class="fa-solid fa-cart-plus"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+            </div><!-- /customizer-steps-container -->
+        </div><!-- /customizer-container -->
+    </section>
+
+
+
+    <!-- Customer Reviews / Testimonials -->
+    <section class="testimonials-section">
+        <div class="section-header text-center">
+            <span class="section-tag">FEEDBACK DE QUEM VESTE</span>
+            <h2>O Clã da Boleiragem</h2>
+            <p class="section-desc">Mais de 1.200 clientes satisfeitos. Veja o que eles dizem sobre as nossas armaduras.</p>
+        </div>
+
+        <!-- Review Cards Grid -->
+        <div class="testimonials-container">
+            <!-- Review Card 1 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="review-date">Há 3 dias</span>
+                </div>
+                <p class="review-text">"Sem brincadeira, a qualidade é de outro planeta. O tecido respira muito bem, o bordado do escudo é impecável e a personalização dourada que montei no site ficou perfeita!"</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #d4af37, #8a6f27);">GB</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Guilherme B.</span>
+                        <span class="user-purchase">Camisa Boleiragem Black &amp; Gold</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Card 2 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="review-date">Há 1 semana</span>
+                </div>
+                <p class="review-text">"Comprei a camisa retro do Brasil e personalizei com o número 9 e meu nome. O simulador é idêntico ao resultado físico. O atendimento via WhatsApp foi super atencioso e rápido!"</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #009c3b, #002776);">TS</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Thiago S.</span>
+                        <span class="user-purchase">Brasil Home Retrô 1970</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Card 3 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="review-date">Há 2 semanas</span>
+                </div>
+                <p class="review-text">"Melhor loja tailandesa do Brasil! O corte da camisa encaixa perfeitamente no corpo. Já comprei 3 vezes e todas vieram perfeitas — personalização impecável e não solta na lavagem."</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #e30613, #7a0000);">MA</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Mateus A.</span>
+                        <span class="user-purchase">Flamengo Home 2024</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Card 4 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="review-date">Há 3 semanas</span>
+                </div>
+                <p class="review-text">"Recebi em apenas 6 dias, vim em embalagem perfeita. A camisa do Real Madrid ficou exatamente como no simulador — dourado reluzente, costura impecável. Virei cliente fiel!"</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #4a90e2, #1b2b4c);">RP</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Rafael P.</span>
+                        <span class="user-purchase">Real Madrid Home 2025</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Card 5 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="review-date">Há 1 mês</span>
+                </div>
+                <p class="review-text">"Presenteei meu pai com uma camisa personalizada do Corinthians no Dia dos Pais. Ele ficou emocionado com a qualidade. Parece oficial. Chegou antes do prazo e bem embalada. ❤️"</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #555, #222);">LC</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Larissa C.</span>
+                        <span class="user-purchase">Corinthians Away 2024</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Card 6 -->
+            <div class="review-card">
+                <div class="review-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    <span class="review-date">Há 1 mês</span>
+                </div>
+                <p class="review-text">"Comprei duas camisas do PSG e uma do Manchester City. Todas com qualidade absurda. O tecido é fresco, o escudo não descola e o acabamento é 1:1 com a original. Vale muito o preço!"</p>
+                <div class="review-footer">
+                    <div class="user-avatar-new" style="background: linear-gradient(135deg, #004170, #98c5e9);">FO</div>
+                    <div class="user-details">
+                        <span class="user-name-new">Felipe O.</span>
+                        <span class="user-purchase">PSG + Man. City Home 2025</span>
+                    </div>
+                    <div class="review-platform">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Aggregate Rating Panel (below cards) -->
+        <div class="rating-panel">
+            <div class="rating-score-block">
+                <span class="rating-big-number">4.9</span>
+                <div class="rating-stars-big">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="rating-count">Baseado em 1.247 avaliações</span>
+            </div>
+            <div class="rating-bars-block">
+                <div class="rating-bar-row">
+                    <span class="bar-label">5 <i class="fa-solid fa-star"></i></span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 84%"></div></div>
+                    <span class="bar-pct">84%</span>
+                </div>
+                <div class="rating-bar-row">
+                    <span class="bar-label">4 <i class="fa-solid fa-star"></i></span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 11%"></div></div>
+                    <span class="bar-pct">11%</span>
+                </div>
+                <div class="rating-bar-row">
+                    <span class="bar-label">3 <i class="fa-solid fa-star"></i></span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 3%"></div></div>
+                    <span class="bar-pct">3%</span>
+                </div>
+                <div class="rating-bar-row">
+                    <span class="bar-label">2 <i class="fa-solid fa-star"></i></span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 1%"></div></div>
+                    <span class="bar-pct">1%</span>
+                </div>
+                <div class="rating-bar-row">
+                    <span class="bar-label">1 <i class="fa-solid fa-star"></i></span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 1%"></div></div>
+                    <span class="bar-pct">1%</span>
+                </div>
+            </div>
+            <div class="rating-tags-block">
+                <span class="rating-tag"><i class="fa-solid fa-shirt"></i> Qualidade Premium</span>
+                <span class="rating-tag"><i class="fa-solid fa-truck"></i> Entrega Rápida</span>
+                <span class="rating-tag"><i class="fa-solid fa-headset"></i> Atendimento 10/10</span>
+                <span class="rating-tag"><i class="fa-solid fa-repeat"></i> Clientes Fiéis</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Physical Location Showroom Section (Fake Location) -->
+    <section class="location-section" id="showroom">
+        <div class="section-header text-center">
+            <span class="section-tag">NOSSA SEDE</span>
+            <h2>Boleiragem Hub & Showroom</h2>
+            <p class="section-desc">Venha conhecer nosso espaço físico exclusivo de mantos de elite. Atendimento personalizado e retirada presencial de pedidos agendados.</p>
+        </div>
+
+        <div class="location-container">
+            <!-- Left Side: Address Details Card -->
+            <div class="location-info-card">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <div class="info-text">
+                        <h4>Endereço Principal</h4>
+                        <p>Av. Paulista, 1000 - Bela Vista</p>
+                        <p>São Paulo - SP | CEP: 01310-100</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div class="info-text">
+                        <h4>Horário de Funcionamento</h4>
+                        <p>Segunda a Sábado: 09h às 20h</p>
+                        <p>Domingos e Feriados: Fechado</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-comments"></i></div>
+                    <div class="info-text">
+                        <h4>Atendimento Presencial</h4>
+                        <p>Visitas e retiradas mediante agendamento direto com nossos consultores no WhatsApp.</p>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C+gostaria+de+agendar+uma+visita+ao+showroom+da+Boleiragem!" target="_blank" class="btn btn-primary btn-glow margin-top btn-block">
+                    <i class="fa-brands fa-whatsapp"></i> Agendar Retirada
+                </a>
+            </div>
+
+            <!-- Right Side: Beautiful Map Card with Cyber Dark Mode Filter -->
+            <div class="location-map-card">
+                <!-- Standard Google Map with styling filters applied -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975765796245!2d-46.6521903!3d-23.5613497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f943179a97e72!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-100!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="dark-mode-map"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide-in Cart Drawer Overlay -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping text-gold"></i> Seu Carrinho</h3>
+            <button class="close-cart-btn" id="cart-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div class="cart-items-wrapper" id="cart-items-container">
+            <!-- Dynamically injected cart items -->
+            <div class="empty-cart-message">
+                <i class="fa-solid fa-shirt"></i>
+                <p>Seu carrinho está vazio.</p>
+                <a href="pages/loja.html" class="btn btn-secondary btn-sm" id="btn-continue-shopping">Ver Coleção</a>
+            </div>
+        </div>
+
+        <!-- Cart Footer / Totals and Coupon -->
+        <div class="cart-drawer-footer">
+            <!-- Coupon input -->
+            <div class="coupon-box">
+                <input type="text" id="coupon-input" placeholder="CUPOM DE DESCONTO">
+                <button id="apply-coupon-btn">Aplicar</button>
+            </div>
+            <div id="coupon-message" class="coupon-message"></div>
+
+            <!-- Prices summary -->
+            <div class="cart-summary-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row text-gold discount-row" style="display: none;">
+                <span>Desconto (Cupom):</span>
+                <span id="cart-discount">- R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Frete:</span>
+                <span class="text-gold">GRÁTIS BRASIL</span>
+            </div>
+            <div class="cart-summary-total">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+
+            <!-- Go to checkout -->
+            <button class="btn btn-primary btn-glow btn-block" id="btn-go-to-checkout">
+                <i class="fa-solid fa-credit-card"></i> Seguir para o Envio
+            </button>
+        </div>
+    </div>
+
+
+
+    <!-- Quick Customization / View Modal for regular catalog items -->
+    <div class="modal-overlay" id="quick-custom-modal-overlay">
+        <div class="quick-modal">
+            <!-- Left: Product Showcase -->
+            <div class="quick-modal-visual">
+                <button class="close-modal-btn" id="quick-modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-visual-inner">
+                    <img id="quick-modal-image" src="" alt="Camisa de Time">
+                </div>
+                <div class="modal-visual-footer">
+                    <div class="modal-badges">
+                        <span class="modal-badge"><i class="fa-solid fa-shield-halved"></i> Premium 1:1</span>
+                        <span class="modal-badge"><i class="fa-solid fa-truck"></i> Frete Grátis</span>
+                    </div>
+                    <p class="quick-modal-desc" id="quick-modal-desc"></p>
+                </div>
+            </div>
+
+            <!-- Right: Configuration Form -->
+            <div class="quick-modal-form">
+                <div class="quick-modal-form-header">
+                    <h3 id="quick-modal-title">Personalização Rápida</h3>
+                    <span class="modal-title-tag">Monte sua armadura</span>
+                </div>
+
+                <div class="input-group">
+                    <label>Deseja personalizar com nome & número?</label>
+                    <div class="choice-row">
+                        <button class="choice-btn active" id="btn-opt-yes"><i class="fa-solid fa-pen-nib"></i> Sim, quero personalizar</button>
+                        <button class="choice-btn" id="btn-opt-no"><i class="fa-solid fa-shirt"></i> Não, camisa lisa</button>
+                    </div>
+                </div>
+
+                <div id="quick-custom-inputs-wrapper">
+                    <div class="input-group">
+                        <label for="quick-name">Nome nas Costas:</label>
+                        <input type="text" id="quick-name" class="form-control text-uppercase" placeholder="Ex: NEYMAR JR" maxlength="12">
+                    </div>
+                    <div class="input-group">
+                        <label for="quick-number">Número:</label>
+                        <input type="number" id="quick-number" class="form-control" placeholder="10" min="1" max="99">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Tamanho:</label>
+                    <div class="size-selector" id="quick-size-selector">
+                        <button class="size-btn" data-size="P">P</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="G">G</button>
+                        <button class="size-btn" data-size="GG">GG</button>
+                        <button class="size-btn" data-size="XG">XG</button>
+                    </div>
+                    <span class="size-helper"><i class="fa-solid fa-circle-info"></i> P (1,65–1,70m) | M (1,70–1,75m) | G (1,75–1,80m) | GG (1,80–1,85m)</span>
+                </div>
+
+                <div class="quick-modal-price-row">
+                    <div>
+                        <span class="price-label-sm">Preço total</span>
+                        <div class="price-display-row">
+                            <span class="original-price-sm">R$ 199,90</span>
+                            <span class="text-gold" id="quick-modal-price" style="font-family: var(--font-title); font-size: 1.8rem; font-weight: 900;">R$ 159,90</span>
+                        </div>
+                    </div>
+                    <span class="badge-discount-tag"><i class="fa-solid fa-fire"></i> 20% OFF</span>
+                </div>
+
+                <button class="btn btn-primary btn-glow btn-block" id="btn-quick-add">
+                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao Carrinho
+                </button>
+                <p class="modal-secure-note"><i class="fa-solid fa-lock"></i> Compra 100% segura · Finalização via WhatsApp</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="#d4af37" stroke-width="2"/>
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="#d4af37" opacity="0.8"/>
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="#d4af37" stroke-width="1.5"/>
+                </svg>
+                <div class="footer-logo-text">
+                    <h3>BOLEIRAGEM IMPORTS</h3>
+                    <p>Mantos Sagrados e Coleções Históricas</p>
+                </div>
+                <p class="footer-desc">Especialistas em importações diretas com acabamento profissional Premium 1:1. Oferecemos as camisas de futebol mais desejadas do planeta com qualidade imbatível.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#customizer">Simulador 2D</a></li>
+                    <li><a href="pages/loja.html">Coleção 2026</a></li>
+                    <li><a href="pages/loja.html">Mais Procuradas</a></li>
+                    <li><a href="#customizer">Camisas Retrô</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-security">
+                <h4>Compra Segura</h4>
+                <p>Nossos pedidos são finalizados via atendimento humanizado 1-a-1 no WhatsApp, garantindo segurança total e tirando todas as suas dúvidas antes do Pix.</p>
+                <div class="badges-row">
+                    <i class="fa-brands fa-pix" title="Pix"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-solid fa-lock" title="SSL Seguro"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Boleiragem Imports - Todos os direitos reservados. Feito com paixão pelo futebol. ⚽</p>
+            <div class="developer-credit">
+                <span>Desenvolvido por:</span>
+                <a href="https://guilherme-portfolio-plum.vercel.app" target="_blank" title="Ver portfólio de Guilherme Batista">
+                    <img src="assets/logo_desenvolvedor.png" alt="Guilherme Batista" class="developer-logo">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

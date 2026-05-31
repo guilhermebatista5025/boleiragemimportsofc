@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boleiragem Store | Vitrine Oficial de Mantos Premium</title>
+    <meta name="description" content="Navegue pela loja completa da Boleiragem Imports. Todas as camisas de time tailandesas 1:1, novidades europeias, nacionais e retrôs históricos.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/loja.css">
+</head>
+<body>
+
+    <!-- Ambient Glow Background Elements -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Brand Logo (links to index.html) -->
+            <a href="../index.html" class="brand-logo" id="nav-logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="url(#goldGradient)" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="20" stroke="url(#goldGradient)" stroke-width="0.5" stroke-dasharray="2 2"/>
+                    <!-- Cleat vector hanging -->
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="url(#goldGradient)" opacity="0.8"/>
+                    <path d="M18 13.5L20 12.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M22 18.5L24 17.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M25 23.5L27 22.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <!-- Cleat studs -->
+                    <path d="M15 31V32.5M19 31V32.5M23 31V32.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <!-- Hanger line -->
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="url(#goldGradient)" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0" y1="0" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ffe082" />
+                            <stop offset="50%" stop-color="#d4af37" />
+                            <stop offset="100%" stop-color="#8a6f27" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">BOLEIRAGEM</span>
+                    <span class="logo-subtitle">IMPORTS</span>
+                </div>
+            </a>
+
+            <!-- Search Bar (Glassmorphism) -->
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Buscar seu time de coração...">
+            </div>
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+                <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i> Início</a>
+                <a href="../index.html#customizer" class="nav-link customizer-shortcut"><i class="fa-solid fa-shirt"></i> Simulador</a>
+                <a href="loja.html" class="nav-link" style="color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 4px; font-weight: 800;"><i class="fa-solid fa-store"></i> Loja</a>
+                <button class="cart-btn" id="cart-toggle">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Shop Dedicated Hero / Banner -->
+    <section class="shop-hero">
+        <div class="shop-hero-content text-center">
+            <span class="section-tag">BOLEIRAGEM STORE</span>
+            <h2>A Vitrine de Mantos Sagrados</h2>
+            <p>O maior acervo de camisas de time tailandesas 1:1 personalizadas do Brasil. Encontre a sua armadura ideal com nome, número e patches oficiais inclusos.</p>
+        </div>
+    </section>
+
+    <!-- Main Products Catalog Section -->
+    <section class="catalog-section" id="catalog" style="margin-top: 2rem;">
+        <!-- Catalog Controls (Filters & Sorting) -->
+        <div class="catalog-controls">
+            <!-- Category Tabs (Glassmorphism Buttons) -->
+            <div class="category-tabs" id="category-filters">
+                <button class="tab-btn active" data-category="all">Todos os Mantos</button>
+                <button class="tab-btn" data-category="nacional">Nacionais</button>
+                <button class="tab-btn" data-category="europeu">Europeus</button>
+                <button class="tab-btn" data-category="retro">Retrô Históricos</button>
+                <button class="tab-btn" data-category="especial">Especiais Boleiragem</button>
+            </div>
+
+            <!-- Sorting dropdown -->
+            <div class="sort-wrapper">
+                <label for="sort-select"><i class="fa-solid fa-arrow-down-short-wide"></i> Ordenar por:</label>
+                <select id="sort-select" class="form-control-sm">
+                    <option value="relevance">Mais Relevantes</option>
+                    <option value="price-asc">Menor Preço</option>
+                    <option value="price-desc">Maior Preço</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-container">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Slide-in Cart Drawer Overlay -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping text-gold"></i> Seu Carrinho</h3>
+            <button class="close-cart-btn" id="cart-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div class="cart-items-wrapper" id="cart-items-container">
+            <!-- Dynamically injected cart items -->
+            <div class="empty-cart-message">
+                <i class="fa-solid fa-shirt"></i>
+                <p>Seu carrinho está vazio.</p>
+                <a href="loja.html" class="btn btn-secondary btn-sm" id="btn-continue-shopping">Ver Coleção</a>
+            </div>
+        </div>
+
+        <!-- Cart Footer / Totals and Coupon -->
+        <div class="cart-drawer-footer">
+            <!-- Coupon input -->
+            <div class="coupon-box">
+                <input type="text" id="coupon-input" placeholder="CUPOM DE DESCONTO">
+                <button id="apply-coupon-btn">Aplicar</button>
+            </div>
+            <div id="coupon-message" class="coupon-message"></div>
+
+            <!-- Prices summary -->
+            <div class="cart-summary-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row text-gold discount-row" style="display: none;">
+                <span>Desconto (Cupom):</span>
+                <span id="cart-discount">- R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Frete:</span>
+                <span class="text-gold">GRÁTIS BRASIL</span>
+            </div>
+            <div class="cart-summary-total">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+
+            <!-- Go to checkout -->
+            <button class="btn btn-primary btn-glow btn-block" id="btn-go-to-checkout">
+                <i class="fa-solid fa-credit-card"></i> Seguir para o Envio
+            </button>
+        </div>
+    </div>
+
+    <!-- Quick Customization / View Modal for regular catalog items -->
+    <div class="modal-overlay" id="quick-custom-modal-overlay">
+        <div class="quick-modal">
+            <div class="quick-modal-header">
+                <h3 id="quick-modal-title">Personalização Rápida</h3>
+                <button class="close-modal-btn" id="quick-modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="quick-modal-body">
+                <div class="quick-modal-grid">
+                    <div class="quick-modal-visual">
+                        <img id="quick-modal-image" src="" alt="Camisa de Time">
+                    </div>
+                    <div class="quick-modal-form">
+                        <p class="quick-modal-desc" id="quick-modal-desc"></p>
+                        
+                        <div class="input-group">
+                            <label>Deseja Personalizar com Nome & Número?</label>
+                            <div class="choice-row">
+                                <button class="choice-btn active" id="btn-opt-yes">Sim (+ R$ 0,00)</button>
+                                <button class="choice-btn" id="btn-opt-no">Não, camisa lisa</button>
+                            </div>
+                        </div>
+
+                        <div id="quick-custom-inputs-wrapper">
+                            <div class="input-group">
+                                <label for="quick-name">Nome nas Costas:</label>
+                                <input type="text" id="quick-name" class="form-control text-uppercase" placeholder="Ex: NEYMAR JR" maxlength="12">
+                            </div>
+                            <div class="input-group">
+                                <label for="quick-number">Número:</label>
+                                <input type="number" id="quick-number" class="form-control" placeholder="10" min="1" max="99">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Tamanho da Camisa:</label>
+                            <div class="size-selector" id="quick-size-selector">
+                                <button class="size-btn" data-size="P">P</button>
+                                <button class="size-btn active" data-size="M">M</button>
+                                <button class="size-btn" data-size="G">G</button>
+                                <button class="size-btn" data-size="GG">GG</button>
+                                <button class="size-btn" data-size="XG">XG</button>
+                            </div>
+                        </div>
+
+                        <div class="quick-modal-price-row">
+                            <span>Preço:</span>
+                            <span class="text-gold font-lg" id="quick-modal-price">R$ 159,90</span>
+                        </div>
+
+                        <button class="btn btn-primary btn-glow btn-block" id="btn-quick-add">
+                            <i class="fa-solid fa-cart-plus"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="#d4af37" stroke-width="2"/>
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="#d4af37" opacity="0.8"/>
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="#d4af37" stroke-width="1.5"/>
+                </svg>
+                <div class="footer-logo-text">
+                    <h3>BOLEIRAGEM IMPORTS</h3>
+                    <p>Mantos Sagrados e Coleções Históricas</p>
+                </div>
+                <p class="footer-desc">Especialistas em importações diretas com acabamento profissional Premium 1:1. Oferecemos as camisas de futebol mais desejadas do planeta com qualidade imbatível.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="../index.html#customizer">Simulador 2D</a></li>
+                    <li><a href="loja.html">Coleção 2026</a></li>
+                    <li><a href="loja.html">Mais Procuradas</a></li>
+                    <li><a href="../index.html#customizer">Camisas Retrô</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-security">
+                <h4>Compra Segura</h4>
+                <p>Nossos pedidos são finalizados via atendimento humanizado 1-a-1 no WhatsApp, garantindo segurança total e tirando todas as suas dúvidas antes do Pix.</p>
+                <div class="badges-row">
+                    <i class="fa-brands fa-pix" title="Pix"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-solid fa-lock" title="SSL Seguro"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Boleiragem Imports - Todos os direitos reservados. Feito com paixão pelo futebol. ⚽</p>
+            <div class="developer-credit">
+                <span>Desenvolvido por:</span>
+                <a href="https://github.com/guilhermebatista5025" target="_blank" title="Ver portfólio de Guilherme Batista">
+                    <img src="../assets/logo_desenvolvedor.png" alt="Guilherme Batista" class="developer-logo">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

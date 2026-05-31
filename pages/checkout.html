@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boleiragem Imports | Finalizar sua Armadura</title>
+    <meta name="description" content="Finalize seu pedido e garanta sua camisa de time tailandesa 1:1 premium com frete grátis e personalização inclusa.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+    <!-- Ambient Glow Background Elements -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Brand Logo -->
+            <a href="../index.html" class="brand-logo" id="nav-logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="url(#goldGradient)" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="20" stroke="url(#goldGradient)" stroke-width="0.5" stroke-dasharray="2 2"/>
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="url(#goldGradient)" opacity="0.8"/>
+                    <path d="M18 13.5L20 12.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M22 18.5L24 17.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M25 23.5L27 22.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M15 31V32.5M19 31V32.5M23 31V32.5" stroke="#ffe082" stroke-width="1.5" stroke-linecap="round"/>
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="url(#goldGradient)" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="goldGradient" x1="0" y1="0" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ffe082" />
+                            <stop offset="50%" stop-color="#d4af37" />
+                            <stop offset="100%" stop-color="#8a6f27" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">BOLEIRAGEM</span>
+                    <span class="logo-subtitle">IMPORTS</span>
+                </div>
+            </a>
+
+            <!-- Search Bar Hidden on Checkout to focus on the form -->
+            <div class="search-box" style="visibility: hidden; pointer-events: none;">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Buscar...">
+            </div>
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+                <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i> Início</a>
+                <a href="loja.html" class="nav-link"><i class="fa-solid fa-store"></i> Loja</a>
+                <button class="cart-btn" id="cart-toggle">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Checkout Section -->
+    <main class="checkout-main-container">
+        <div class="checkout-wrapper" id="checkout-root">
+            
+            <!-- Dual Column Layout: Left Column = Form / Right Column = Sticky Order Summary -->
+            <div class="checkout-grid" id="checkout-active-view">
+                
+                <!-- Left Column (Shipping and Payment Forms) -->
+                <div class="checkout-form-card">
+                    <div class="checkout-form-header">
+                        <h2><i class="fa-solid fa-shield-halved text-gold"></i> Finalização Segura</h2>
+                        <p>Complete as informações para preparar o envio da sua armadura premium.</p>
+                    </div>
+
+                    <!-- Steps tracker tabs -->
+                    <div class="checkout-steps">
+                        <div class="step active" data-step="1">1. Envio</div>
+                        <div class="step" data-step="2">2. Pagamento</div>
+                    </div>
+
+                    <!-- Core Form -->
+                    <form id="checkout-form">
+                        
+                        <!-- Step 1: Shipping Details -->
+                        <div class="checkout-step-content active" id="step-1-content">
+                            <h3 class="step-subtitle"><i class="fa-solid fa-truck-fast text-gold"></i> Endereço para Entrega</h3>
+                            
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="client-name">Nome Completo:</label>
+                                    <input type="text" id="client-name" class="form-control" required placeholder="Digite seu nome completo">
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-phone">WhatsApp com DDD:</label>
+                                    <input type="tel" id="client-phone" class="form-control" required placeholder="(11) 99999-9999">
+                                </div>
+                            </div>
+
+                            <div class="form-row-3">
+                                <div class="form-group">
+                                    <label for="client-cep">CEP:</label>
+                                    <div class="cep-input-wrapper">
+                                        <input type="text" id="client-cep" class="form-control" required placeholder="00000-000">
+                                        <span class="cep-loader" id="cep-loader"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                                    </div>
+                                </div>
+                                <div class="form-group" style="grid-column: span 2;">
+                                    <label for="client-street">Rua / Avenida:</label>
+                                    <input type="text" id="client-street" class="form-control" required placeholder="Digite seu endereço">
+                                </div>
+                            </div>
+
+                            <div class="form-row-3">
+                                <div class="form-group">
+                                    <label for="client-number">Número:</label>
+                                    <input type="text" id="client-number" class="form-control" required placeholder="Ex: 123">
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-neighborhood">Bairro:</label>
+                                    <input type="text" id="client-neighborhood" class="form-control" required placeholder="Bairro">
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-city">Cidade / UF:</label>
+                                    <input type="text" id="client-city" class="form-control" required placeholder="São Paulo/SP">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-complement">Complemento / Ponto de Referência (Opcional):</label>
+                                <input type="text" id="client-complement" class="form-control" placeholder="Apto, bloco, casa nos fundos, etc.">
+                            </div>
+
+                            <button type="button" class="btn btn-primary btn-block margin-top" id="btn-next-step">
+                                Continuar para Pagamento <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- Step 2: Payment Details -->
+                        <div class="checkout-step-content" id="step-2-content">
+                            <h3 class="step-subtitle"><i class="fa-solid fa-credit-card text-gold"></i> Método de Pagamento</h3>
+                            
+                            <div class="payment-methods-grid">
+                                <!-- Pix option -->
+                                <div class="payment-card active" data-payment="pix">
+                                    <div class="payment-radio"><i class="fa-solid fa-circle-dot"></i></div>
+                                    <div class="payment-details">
+                                        <span class="payment-name"><i class="fa-brands fa-pix text-gold"></i> Pix (Aprovação Instantânea)</span>
+                                        <span class="payment-discount">Ganhe mais 5% de desconto extra no total</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Card option -->
+                                <div class="payment-card" data-payment="card">
+                                    <div class="payment-radio"><i class="fa-regular fa-circle"></i></div>
+                                    <div class="payment-details">
+                                        <span class="payment-name"><i class="fa-regular fa-credit-card"></i> Cartão de Crédito</span>
+                                        <span class="payment-discount">Em até 12x via link seguro de pagamento</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="payment-info-alert">
+                                <i class="fa-solid fa-circle-info text-gold"></i>
+                                <p>Seu pedido será enviado formatado e pronto para confirmação humana. Finalizaremos o envio do Pix ou do Link do Cartão de forma 100% segura diretamente no WhatsApp!</p>
+                            </div>
+
+                            <div class="checkout-buttons-row">
+                                <button type="button" class="btn btn-secondary" id="btn-prev-step">
+                                    <i class="fa-solid fa-arrow-left"></i> Voltar
+                                </button>
+                                <button type="submit" class="btn btn-primary btn-glow" id="btn-finalize-order">
+                                    <i class="fa-brands fa-whatsapp"></i> Enviar Pedido no WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right Column (Sticky Summary Sidebar Card) -->
+                <div class="checkout-summary-column">
+                    <div class="checkout-summary-sticky-card">
+                        <h3 class="summary-card-title"><i class="fa-solid fa-bag-shopping text-gold"></i> Resumo do Pedido</h3>
+                        
+                        <!-- List of items inside checkout -->
+                        <div class="checkout-summary-items-list" id="checkout-summary-items">
+                            <!-- Items injected by JS -->
+                        </div>
+
+                        <!-- Coupon Area inside Checkout page -->
+                        <div class="checkout-coupon-wrapper">
+                            <label for="coupon-input" class="coupon-label">Tem cupom de desconto?</label>
+                            <div class="coupon-box">
+                                <input type="text" id="coupon-input" placeholder="CUPOM">
+                                <button id="apply-coupon-btn">Aplicar</button>
+                            </div>
+                            <div id="coupon-message" class="coupon-message"></div>
+                        </div>
+
+                        <!-- Prices Details -->
+                        <div class="checkout-prices-summary">
+                            <div class="cart-summary-row">
+                                <span>Subtotal:</span>
+                                <span id="cart-subtotal">R$ 0,00</span>
+                            </div>
+                            <div class="cart-summary-row text-gold discount-row" style="display: none;">
+                                <span>Cupom Aplicado:</span>
+                                <span id="cart-discount">- R$ 0,00</span>
+                            </div>
+                            <div class="cart-summary-row text-gold pix-discount-row" style="display: none;">
+                                <span>Desconto Pix (5%):</span>
+                                <span id="checkout-pix-discount">- R$ 0,00</span>
+                            </div>
+                            <div class="cart-summary-row">
+                                <span>Frete Brasil:</span>
+                                <span class="text-gold" style="font-weight: 700;">GRÁTIS</span>
+                            </div>
+                            <div class="cart-summary-total">
+                                <span>Total Final:</span>
+                                <span id="cart-total">R$ 0,00</span>
+                            </div>
+                        </div>
+
+                        <div class="checkout-badges-security">
+                            <div class="security-badge"><i class="fa-solid fa-lock text-gold"></i> Compra 100% Protegida</div>
+                            <div class="security-badge"><i class="fa-solid fa-arrows-spin text-gold"></i> Qualidade Premium Thai 1:1</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Fallback Empty Cart State View (Hidden by default, shown if cart length is 0) -->
+            <div class="checkout-empty-state" id="checkout-empty-state" style="display: none;">
+                <div class="empty-state-card text-center">
+                    <div class="empty-icon-wrapper">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <h2>Seu carrinho está vazio!</h2>
+                    <p>Parece que você ainda não escolheu seu manto sagrado. Navegue pelo nosso catálogo e personalize a sua armadura.</p>
+                    <a href="loja.html" class="btn btn-primary btn-glow margin-top"><i class="fa-solid fa-store"></i> Ver Coleção 2026</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Slide-in Cart Drawer Overlay (for consistancy when navigating around navbar) -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping text-gold"></i> Seu Carrinho</h3>
+            <button class="close-cart-btn" id="cart-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items-wrapper" id="cart-items-container">
+            <div class="empty-cart-message">
+                <i class="fa-solid fa-shirt"></i>
+                <p>Seu carrinho está vazio.</p>
+                <a href="loja.html" class="btn btn-secondary btn-sm" id="btn-continue-shopping">Ver Coleção</a>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="coupon-box" style="display:none;"> <!-- Hidden inside checkout drawer to avoid double inputs -->
+                <input type="text" id="coupon-input-drawer-fake">
+            </div>
+            <div class="cart-summary-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal-drawer">R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row text-gold discount-row-drawer" style="display: none;">
+                <span>Desconto:</span>
+                <span id="cart-discount-drawer">- R$ 0,00</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Frete:</span>
+                <span class="text-gold">GRÁTIS</span>
+            </div>
+            <div class="cart-summary-total">
+                <span>Total:</span>
+                <span id="cart-total-drawer">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary btn-glow btn-block" id="btn-go-to-checkout" style="display:none;"></button>
+        </div>
+    </div>
+
+    <!-- Premium Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="#d4af37" stroke-width="2"/>
+                    <path d="M19 14L28 26C29.5 28 27.5 30.5 25 30.5H16.5C14.5 30.5 13 28.5 14 26.5L19 14Z" fill="#d4af37" opacity="0.8"/>
+                    <line x1="25" y1="6" x2="19" y2="14" stroke="#d4af37" stroke-width="1.5"/>
+                </svg>
+                <div class="footer-logo-text">
+                    <h3>BOLEIRAGEM IMPORTS</h3>
+                    <p>Mantos Sagrados e Coleções Históricas</p>
+                </div>
+                <p class="footer-desc">Especialistas em importações diretas com acabamento profissional Premium 1:1. Oferecemos as camisas de futebol mais desejadas do planeta com qualidade imbatível.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="../index.html#customizer">Simulador 2D</a></li>
+                    <li><a href="loja.html">Coleção 2026</a></li>
+                    <li><a href="loja.html">Mais Procuradas</a></li>
+                    <li><a href="../index.html#customizer">Camisas Retrô</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-security">
+                <h4>Compra Segura</h4>
+                <p>Nossos pedidos são finalizados via atendimento humanizado 1-a-1 no WhatsApp, garantindo segurança total e tirando todas as suas dúvidas antes do Pix.</p>
+                <div class="badges-row">
+                    <i class="fa-brands fa-pix" title="Pix"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-solid fa-lock" title="SSL Seguro"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Boleiragem Imports - Todos os direitos reservados. Feito com paixão pelo futebol. ⚽</p>
+            <div class="developer-credit">
+                <span>Desenvolvido por:</span>
+                <a href="https://github.com/guilhermebatista5025" target="_blank" title="Ver portfólio de Guilherme Batista">
+                    <img src="../assets/logo_desenvolvedor.png" alt="Guilherme Batista" class="developer-logo">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+</html>
